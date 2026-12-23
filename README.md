@@ -1,5 +1,7 @@
 # Omni Display 1.3alpha
 
+Omni Display adds a wraparound view and a flight HUD to vehicle cockpits in Minecraft 1.21.1 (NeoForge). This experimental build skips a second rendering pass for hidden screens and caches cockpit detection. See the [1.3 alpha notes](RELEASE_1_3ALPHA.md) for testing details.
+
 基于 1.2 的优化实验版。不可见屏幕跳过第二次绘制，并缓存屏幕面及座舱识别信息。使用和测试说明见 [RELEASE_1_3ALPHA.md](RELEASE_1_3ALPHA.md)。
 
 基于 1.1alpha-shader2fix。Minecraft 1.21.1 / NeoForge；不包含 1.2alpha 的虚拟摄像机或六面合成。
